@@ -40,4 +40,5 @@ yarn-error.log*
 next-env.d.ts
 
 # restored after malware removal
-config.bat
+
+.env*
